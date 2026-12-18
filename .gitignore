@@ -1,0 +1,17 @@
+# Vídeos
+*.mp4
+*.avi
+*.mov
+
+# Modelos de inteligência artificial
+*.pt
+*.pth
+*.onnx
+
+# Ambientes Python
+venv/
+.venv/
+__pycache__/
+
+# Arquivos temporários
+*.pyc
