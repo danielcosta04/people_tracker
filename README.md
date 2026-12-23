@@ -21,6 +21,11 @@ Cada objeto detectado recebe um ID único, uma bounding box colorida por classe,
 - Dependências em `requirements.txt`: `ultralytics`, `opencv-python`, `numpy` e `lapx`
 - GPU NVIDIA é opcional. Sem ela, o projeto roda na CPU com as configurações abaixo
 
+##Diagrama
+
+<img width="4076" height="2180" alt="people_tracker-diagram" src="https://github.com/user-attachments/assets/525032ca-85f7-4267-b412-15d91fd97a15" />
+
+
 ## Instalação
 
 ```bash
